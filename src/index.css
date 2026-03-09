@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 20% 98%;
+    --foreground: 90 10% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 90 10% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 90 10% 15%;
+
+    --primary: 88 30% 28%;
+    --primary-foreground: 40 20% 98%;
+
+    --secondary: 30 50% 92%;
+    --secondary-foreground: 90 10% 15%;
+
+    --muted: 40 15% 94%;
+    --muted-foreground: 90 5% 45%;
+
+    --accent: 28 80% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 40 15% 88%;
+    --input: 40 15% 88%;
+    --ring: 88 30% 28%;
+
+    --radius: 0.75rem;
+
+    --golden: 42 90% 55%;
+    --golden-foreground: 90 10% 15%;
+
+    --olive-light: 88 20% 40%;
+    --sand: 30 40% 85%;
+
+    --font-heading: 'Montserrat', sans-serif;
+    --font-body: 'Inter', sans-serif;
+
+    --shadow-card: 0 4px 20px -4px hsla(90, 10%, 15%, 0.08);
+    --shadow-elevated: 0 12px 40px -8px hsla(90, 10%, 15%, 0.12);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
