@@ -4,11 +4,8 @@
 A modern, minimalist website for **Kiri Tours & Travel** — a Kenya-based tour and travel company offering unforgettable experiences across East Africa including safaris, beach vacations, island tours, and cultural adventures.
 **URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
 ![Kiri Tours & Travel](src/assets/hero-safari.jpg)
-## How can I edit this code?
----
-There are several ways of editing your application.
-## 🌍 About the Project
-**Use Lovable**
+
+
 Kiri Tours & Travel creates memorable travel experiences across East Africa. This website serves as the company's digital storefront, showcasing destinations, tour packages, traveler testimonials, and a photo gallery — all wrapped in a clean, nature-inspired design.
 Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
 ### Key Features
