@@ -38,7 +38,7 @@ const Footer = () => {
                 <Mail className="h-4 w-4 text-accent" /> info@kiritours.co.ke
               </div>
               <div className="flex items-center gap-2 text-background/60 text-sm">
-                <Phone className="h-4 w-4 text-accent" /> +254 700 000 000
+                <Phone className="h-4 w-4 text-accent" /> +254 707 760 345
               </div>
               <div className="flex items-center gap-2 text-background/60 text-sm">
                 <MapPin className="h-4 w-4 text-accent" /> Nairobi, Kenya
